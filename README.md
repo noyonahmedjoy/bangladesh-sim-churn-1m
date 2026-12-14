@@ -28,14 +28,14 @@ design, so the file loads straight into a NumPy array).
 
 ## Column descriptors
 
-| Column | Type | Description (EN) | বিবরণ (BN) | Range |
-|---|---|---|---|---|
-| `tenure` | integer | Months the customer has used the SIM | কত মাস ধরে সিম চালাচ্ছেন | 1–72 |
-| `recharge` | integer | Average monthly recharge (BDT) | মাসে গড়ে কত টাকা রিচার্জ করেন | 20–2,500 |
-| `complaints` | integer | Complaints made to customer care | কাস্টমার কেয়ারে কয়বার অভিযোগ করেছেন | 0–8 |
-| `inactive_days` | integer | Days since the last recharge | শেষ রিচার্জের পর কতদিন পার হয়েছে | 0–90 |
-| `package` | binary | Has a monthly package (1 = yes) | মাসিক প্যাকেজ নেওয়া আছে কিনা (১ = আছে) | 0/1 |
-| `churned` | binary (label) | Left the SIM (1 = churned) | সিম ছেড়ে দিয়েছেন কিনা (১ = চলে গেছেন) | 0/1 |
+| Column | Type | Description (EN) | Range |
+|---|---|---|---|
+| `tenure` | integer | Months the customer has used the SIM | 1–72 |
+| `recharge` | integer | Average monthly recharge (BDT) | 20–2,500 |
+| `complaints` | integer | Complaints made to customer care | 0–8 |
+| `inactive_days` | integer | Days since the last recharge | 0–90 |
+| `package` | binary | Has a monthly package (1 = yes) | 0/1 |
+| `churned` | binary (label) | Left the SIM (1 = churned) | 0/1 |
 
 ## Summary statistics
 
